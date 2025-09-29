@@ -279,6 +279,7 @@ namespace MatchingGameTemplate
             //If the game is over, listen for the Restart and MainMenu buttons
             if (isGameOver == true)
             {
+                ScoreManagerGINVO.Instance.SubmitPlayerScore(score);
                 //The jump button restarts the game
                 if (Input.GetButtonDown(confirmButton))
                 {
